@@ -1,0 +1,6 @@
+**Int juegomillonario**: Quien no se ha tirado tardes y noches viendo programas como pasa palabra o ahora caigo, pues ahora tienes tu la oportunidad de jugar y intentar responder bien para poder ser millonario!
+**Int juegocompletoporteria**: Un juego clasico que no te aburrira nunca. ¿Te ves capaz de meter el balon dentro de la porteria? Seguro que lo ves muy facil pero te hara desesperarte si no lo consigues!
+**Int juegooperaciones**: Seguramente no te guste las matematicas o si... Tendras la oportunidad de hacer ver tus habilidades para resolver operaciones matematicas, pero no te desanimes si fallas!
+**Int ahorcado**: Esos dias en el colegio donde se dejaba de dar clase para jugar al ahorcado seguramente eran los mejores de tu infacia. Pues bien, ahora podras jugar y desmostrar que eras el mejor de tu clase intentado pasar la prueba!
+**Int juegomemory**: Todos pensamos que tenemos una gran memoria pero y si no... Adentrate en el juego e intenta memorizar todas las letras que puedas. Seguro que no tienes tanta memoria pez no?
+**Int juegosaleatorios**: Mucha gente piensa que los ordenadores son mas inteligentes que las personas. Demuestra que no es asi adivinando el numero que ha elegido el ordenador y hazle sentir un poco tonto!
