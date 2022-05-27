@@ -2,17 +2,17 @@
 
 
 
-En esta captura se ve las librerías, las constantes, la estructura, la función principal y las funciones de cada juego.
-Es necesario la libreria<stdio.h> para leer por teclado informacion y para imprimir por pantalla informacion.
-Es necesario la libreria<string.h> para comparar cadenas de caracteres en nuestro menu.
-Es necesario la libreria<time.h> para emplear un retardo en la ejecucion de distintos juegos(Sleep(10)).
-Es necesario la libreria<windows.h> para emplear system("cls").
-Es necesario la libreria<conio.h> para emplear las funciones getch() y kbhit().
-La estructura jugador define las variables de los datos de los jugadores. Los datos se almacenan en un vector de jugadores de hasta 100 jugadores por ejecucion.  
-En las funciones de cada juego hay definidas mas funciones, necesarias para la ejecución de estos.
-La función juegocompleto ejecuta el juego completo.
-La función espacios, esta creada para pedir un espacio para continuar.
-Las demás funciones vistas en la captura ejecutan los juegos asociados a cada parada.
+* En esta captura se ve las librerías, las constantes, la estructura, la función principal y las funciones de cada juego.
+* Es necesario la libreria<stdio.h> para leer por teclado informacion y para imprimir por pantalla informacion.
+* Es necesario la libreria<string.h> para comparar cadenas de caracteres en nuestro menu.
+* Es necesario la libreria<time.h> para emplear un retardo en la ejecucion de distintos juegos(Sleep(10)).
+* Es necesario la libreria<windows.h> para emplear system("cls").
+* Es necesario la libreria<conio.h> para emplear las funciones getch() y kbhit().
+* La estructura jugador define las variables de los datos de los jugadores. Los datos se almacenan en un vector de jugadores de hasta 100 jugadores por ejecucion.  
+* En las funciones de cada juego hay definidas mas funciones, necesarias para la ejecución de estos.
+* La función juegocompleto ejecuta el juego completo.
+* La función espacios, esta creada para pedir un espacio para continuar.
+* Las demás funciones vistas en la captura ejecutan los juegos asociados a cada parada.
 
 
 
