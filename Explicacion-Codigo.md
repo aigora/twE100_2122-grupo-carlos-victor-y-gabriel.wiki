@@ -15,4 +15,7 @@
 * Las demás funciones vistas en la captura ejecutan los juegos asociados a cada parada.
 
 
+![c2](https://user-images.githubusercontent.com/80397099/170688835-c2d76810-056b-4d35-89b3-3f5a1a64b1af.png)
 
+* En esta captura se aprecia el inicio del menu y la apertura del fichero (Mapa_metro.txt), que nos sirve para imprimir el mapa del metro en pantalla.
+* Esto es el comienzo de nuestro programa en el documento .c del trabajo final se podrán apreciar comentarios en el codigo con distintas explicaciones de este. 
