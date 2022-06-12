@@ -12,4 +12,5 @@ Esto es lo que vería el jugador:
 
 Viendo el código utilizamos la opción "a"(añadir) cuando abrimos el fichero, para que no he elimine el contenido de este como si haría la opción "w"(escribir), y a continuación se escribe en el fichero el nombre del nuevo ganador y la edad a la que supero el juego.
 
+![codigo](https://user-images.githubusercontent.com/99834965/173243530-1c0d6c68-f6fa-4cbc-ade2-baf930aa1597.png)
 
