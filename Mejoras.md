@@ -14,3 +14,4 @@ Viendo el código utilizamos la opción "a"(añadir) cuando abrimos el fichero, 
 
 ![codigo](https://user-images.githubusercontent.com/99834965/173243530-1c0d6c68-f6fa-4cbc-ade2-baf930aa1597.png)
 
+Por último hemos limpiado el repositorio para que no haya confusión en los elementos que componen nuestra entrega final.
