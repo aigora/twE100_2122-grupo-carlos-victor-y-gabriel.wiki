@@ -6,4 +6,6 @@ El código de estas funciones se puede observar en el documento lib.c
 
 Otra mejora ha sido la escritura de los nombres de los jugadores que han pasado el juego en el fichero del mapa.
 Este mapa y el listado se muestran por pantalla cuando el jugador elige la opción de jugar en el menu.
-Esto es lo que vería el jugador:
+Esto es lo que vería el jugador
+![mapa](https://user-images.githubusercontent.com/99834965/173243314-afa1f86f-2a44-4d79-8c23-7d97c54f17e5.png)
+:
